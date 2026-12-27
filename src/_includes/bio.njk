@@ -1,0 +1,5 @@
+{% set person = contributors | named(author) %}
+<section class="bio" aria-labelledby="bio-heading">
+  <h2 id="bio-heading" class="label">About the {{ "artist" if contributions[slug].layout == "visual" else "author" }}</h2>
+  <p>{{ person.bio }}</p>
+</section>

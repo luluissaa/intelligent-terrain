@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+title: Contributors
+permalink: /contributors/
+---
+<div class="people">
+  <h1>Contributors</h1>
+  <p class="people-intro">Edited by {{ site.editors | join(" and ") }}, with research partners Ferme Lanthorn, Wakefield, Quebec.</p>
+
+  {% for group in [["editors", "Editors"], ["contributors", "Contributors"], ["partners", "Research partners"]] %}
+  <section aria-labelledby="{{ group[0] }}">
+    <h2 id="{{ group[0] }}" class="label">{{ group[1] }}</h2>
+    {% for person in contributors %}{% if person.group == group[0] %}
+    <div class="person">
+      <div>
+        <h3>{{ person.name }}</h3>
+        {% if person.role %}<p class="role">{{ person.role }}</p>{% endif %}
+        {% for s in collections.sections | ofKind("contribution") %}{% if s.data.author == person.name %}
+        <a class="work" href="{{ s.url | url }}">{{ s.data.title }}</a>
+        {% endif %}{% endfor %}
+      </div>
+      <div class="person-bio">{{ person.bio | markdown | safe }}</div>
+    </div>
+    {% endif %}{% endfor %}
+  </section>
+  {% endfor %}
+</div>

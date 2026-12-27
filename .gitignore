@@ -1,0 +1,19 @@
+node_modules/
+_site/
+.cache/
+images/originals/*.heic
+.DS_Store
+
+# Internal: stays on this Mac, never in the public repository.
+# The site builds from its own copies in src/.
+content-package/
+handoff/
+HANDOFF.md
+NOTES_FOR_LUISA.md
+CLAUDE.md
+SPEC.md
+design-reference/
+.claude/
+/images/
+# Unfinished text. Remove this line when it is ready to publish.
+src/content/02-editors-introduction.md

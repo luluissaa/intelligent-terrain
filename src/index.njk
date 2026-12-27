@@ -1,0 +1,100 @@
+---
+layout: layouts/base.njk
+title: Home
+eleventyComputed:
+  description: "{{ home.description }}"
+---
+{% macro moduleRows(items, blurbs) %}
+<ul class="module-rows">
+{% for m in items %}
+  <li><a href="{{ m.url | url }}">
+    <span class="num">{{ m.data.module_number }}.</span>
+    <span class="t">{{ m.data.title }}</span>
+    <span class="blurb">{{ blurbs[m.data.slug] }}</span>
+  </a></li>
+{% endfor %}
+</ul>
+{% endmacro %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="label">{{ site.publisher }} · A reader</p>
+    <h1>{{ site.title }}</h1>
+    <p class="subtitle">{{ site.subtitle }}</p>
+    <p class="hero-description">{{ home.description }}</p>
+    <p class="hero-editors">Edited by {{ site.editors | join(" and ") }} · {{ site.place }}, {{ site.year }}</p>
+    <div class="buttons">
+      <a class="button button-solid" href="{{ '/introduction/' | url }}">Begin reading</a>
+      <a class="button" href="{{ '/print/' | url }}">Printable PDF</a>
+    </div>
+  </div>
+  <figure class="hero-figure">
+    {% picture "lupine-4.jpg", "A hillside in Iceland covered in purple lupines and white flowers under a ridge of cloud", "(min-width: 1000px) 500px, 100vw", true %}
+    <figcaption>Lupines, Iceland, June 2024.</figcaption>
+  </figure>
+</section>
+
+<section id="about" class="ruled" aria-labelledby="about-heading">
+  <div class="excerpt">
+    <h2 id="about-heading">Introduction</h2>
+    <p>I don’t have a preference for whether you, the reader, use AI or not. Perhaps that’s irrelevant when the feeling is an irresolvable one towards the constant race to the bottom in all facets of life. Cheaper language, cheaper art, cheaper fun.</p>
+    <p class="indent">You will enter this publication, <em>Intelligent Terrain</em>, as a finalized “thing.” This “thing” is where I have let the phrase more-than-human lose its meaning every time I recite it.</p>
+    <p class="asterism" aria-hidden="true">*</p>
+    <p class="pull">Annihilation and emancipation feel uncomfortably alike.</p>
+    <a class="underlined continue" href="{{ '/introduction/' | url }}">Continue reading — Luisa Ji</a>
+  </div>
+</section>
+
+<section id="contents" class="ruled" aria-labelledby="contents-heading">
+  <div class="toc">
+    <h2 id="contents-heading">Contents</h2>
+
+    <ul class="front-rows">
+    {% for s in collections.sections | ofKind("front-matter") %}
+      <li><a href="{{ s.url | url }}"><span class="t">{{ s.data.title }}</span> <span class="by">{{ s.data.author }}</span></a></li>
+    {% endfor %}
+    </ul>
+
+    <div>
+      <h3 class="label">Modules</h3>
+      {{ moduleRows(collections.sections | modulesBetween(1, 4), home.blurbs) }}
+    </div>
+
+    <div class="contributions">
+      <h3 class="label">Contributions</h3>
+      <ul>
+      {% for c in collections.sections | ofKind("contribution") %}
+        <li><a href="{{ c.url | url }}">
+          <span class="t">{{ c.data.title }}</span>
+          <span class="by">by {{ c.data.author }}</span>
+          <span class="kind">{{ home.kinds[c.data.slug] }}</span>
+        </a></li>
+      {% endfor %}
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="label">Modules 5–6</h3>
+      {{ moduleRows(collections.sections | modulesBetween(5, 6), home.blurbs) }}
+    </div>
+
+    <div>
+      <h3 class="label">Reflections</h3>
+      <ul class="reflection-rows">
+      {% for r in collections.sections | ofKind("reflection") %}
+        <li><a href="{{ r.url | url }}"><span class="t">{{ r.data.title }}</span></a></li>
+      {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="ruled" aria-label="From the residencies">
+  <div class="strip">
+  {% for photo in home.strip %}
+    <figure>
+      {% picture photo.file, photo.alt, "(min-width: 1200px) 260px, (min-width: 640px) 45vw, 100vw" %}
+      <figcaption>{{ photo.caption | safe }}</figcaption>
+    </figure>
+  {% endfor %}
+  </div>
+</section>

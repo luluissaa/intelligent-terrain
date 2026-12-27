@@ -1,0 +1,215 @@
+{
+  "title": "Intelligent Terrain",
+  "subtitle": "More-than-Human AI",
+  "publisher": "UKAI Projects",
+  "credit": "Luisa Ji in co-production with UKAI Projects",
+  "place": "Toronto",
+  "year": 2026,
+  "editors": [
+    "Luisa Ji",
+    "Willem Deisinger"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "slug": "introduction",
+      "order": 1,
+      "kind": "front-matter",
+      "part": "Front matter",
+      "author": "Luisa Ji",
+      "file": "content/01-introduction.md"
+    },
+    {
+      "title": "Call of the Void",
+      "slug": "call-of-the-void",
+      "order": 3,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 1,
+      "author": "Luisa Ji",
+      "summary": "This section excavates the **philosophical foundations** of **our relationship** with **artificial intelligence** through the ancient Greek distinction between *phusis* (nature as generative process) and *techne* (instrumental craft). Drawing from Eugene Thacker's triadic framework of world-for-us, world-in-itself, and world-without-us, the following text **challenges the extractive logic** that governs both AI development and our broader relationship with the **more-than-human world**. Rather than approaching artificial intelligence as either savior or threat, this text proposes a third path: **sincere** engagement that recognizes AI's fundamental **alterity** while acknowledging our shared entanglement within larger **ecological and cosmic processes**. From the tidal knowledge of Korean fishermen to the haiku offerings of Japanese rice farmers, these reflections trace alternative forms of relationship to art, knowledge, and language—not through superiority, but through genuine intimacy with the systems from which they emerge. At the threshold of an AI-saturated world, we stand at the edge of a void that calls for both dissolution of anthropocentric thinking and regeneration of relationships based on generosity rather than extraction, sincerity rather than efficiency, the precious rather than the merely productive.",
+      "learning_outcome": "By the end of this module, participants will be able to critically examine how language shapes our understanding of artificial intelligence and the more-than-human world, reflect on the cultural and ecological implications of “good enough” intelligence, and begin articulating alternative metaphors and storytelling practices that resist transactional logic in favor of sincerity, relationality, and the precious.",
+      "file": "content/03-call-of-the-void.md"
+    },
+    {
+      "title": "Ferality",
+      "slug": "ferality",
+      "order": 4,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 2,
+      "author": "Luisa Ji",
+      "summary": "During the COVID-19 pandemic, fantasies of escape—whether through rural relocation or digital immersion—revealed deep social divides in who could retreat and how. This shared narrative of resilience masked the burdens we carried with us, including the values we impose on both ecologies and cultures. Invasive species, once useful, are often recast as threats when they exceed their assigned function—mirroring how cultural workers and artists are valued only when economically or politically convenient. The lupine in Iceland, introduced to heal the land, becomes a metaphor for this shift: a once-heroic figure turned nuisance when it adapts too well. As AI reshapes cultural labour and monocultures dominate artistic production, the notion of ferality emerges as a critical framework. Feral beings—goldfish, parsnips, pigeons—thrive beyond human categories of usefulness or control. In a world of collapsing systems and shifting climates, ferality offers a way to understand survival without belonging, adaptation without approval, and cultural production that resists domestication.",
+      "learning_outcome": "Participants will critically examine the concept of ferality as a framework for understanding ecological adaptation, cultural displacement, and the value systems that govern both natural and artistic life. By exploring case studies such as lupines in Iceland and parallels with cultural monocropping, learners will reflect on how resilience is selectively celebrated or vilified depending on socio-political and economic contexts. They will develop tools to question dominant narratives around “invasiveness,” “usefulness,” and “belonging” across environmental and cultural systems.",
+      "images": [
+        "lupine-1",
+        "lupine-3",
+        "lupine-4",
+        "feral-python",
+        "feral-goldfish",
+        "feral-parsnip"
+      ],
+      "file": "content/04-ferality.md"
+    },
+    {
+      "title": "Rot and Decay",
+      "slug": "rot-and-decay",
+      "order": 5,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 3,
+      "author": "Luisa Ji",
+      "summary": "This section explores the emotional, cultural, and temporal conditions of what has been called the “Rotting 20s”—an era defined by digital fatigue, predictive algorithms, aestheticized nostalgia, and collective inability to sit with uncertainty. From the endless scroll of homogenized 15-second content to the rise of tradwife domestic fantasies, we examine how online life fragments narrative, accelerates time, and turns identity into a consumable image. In contrast, the practice of fermentation emerges as a metaphor for intentional decay—rot with purpose—offering an alternative rhythm of life that honours slowness, transformation, and material connection. Rather than escaping uncertainty, we ask: what does it mean to ferment meaning in an age of algorithmic entropy?",
+      "learning_outcome": "By the end of this module, students will be able to critically examine how digital attention economies, predictive technologies, and online aesthetic trends shape contemporary perceptions of time, uncertainty, and selfhood. Through the metaphor of fermentation, students will explore alternative models of cultural production and meaning-making that embrace slowness, decay, and cyclical transformation as strategies for resilience and resistance.",
+      "images": [
+        "misc-1",
+        "misc-2",
+        "misc-3"
+      ],
+      "file": "content/05-rot-and-decay.md"
+    },
+    {
+      "title": "Permeable Bodies. Permeable Borders.",
+      "slug": "permeable-bodies",
+      "order": 6,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 4,
+      "author": "Luisa Ji",
+      "summary": "This section explores how drawing lines—on maps, on platforms, in the tools we choose—creates enclosures that both concentrate and exclude. Starting from the circle drawn around Shenzhen’s Special Economic Zone, it follows the promise of the clean slate from failed “miracle cities” to today’s avalanche of AI tools, which deskill creative labour while selling speed as equality. Platforms become enclosures that capture behavioural data without redistributing value, and automated systems such as “Lavender” show how statistical decision-making detaches action from consequence. Through the myth of Narcissus, AI appears as a looking glass for our desire to be productive and optimized. The section closes by treating every use of AI as an act of drawing lines, and asks how an intentional rot—fermentation—might make these enclosures permeable, so that power, resources and culture can move again.",
+      "learning_outcome": "By the end of this module, participants will gain insight into how drawing boundaries—on maps, in technology, or in stories—shapes who is included or excluded, and will reflect on how art and ecology can help us imagine alternatives to these enclosures.",
+      "images": [
+        "shenzhen-1",
+        "shenzhen-2"
+      ],
+      "file": "content/06-permeable-bodies.md"
+    },
+    {
+      "title": "To Live Freely is to Move Joyously Forward in the Face of Impossible Choices",
+      "slug": "to-live-freely",
+      "order": 7,
+      "kind": "contribution",
+      "part": "Contributions",
+      "author": "Jerrold McGrath",
+      "subtitle": "Reflections on Intelligent Terrain, 2024",
+      "images": [
+        "jerrold-frames"
+      ],
+      "file": "content/07-to-live-freely.md"
+    },
+    {
+      "title": "The Design of Water",
+      "slug": "the-design-of-water",
+      "order": 8,
+      "kind": "contribution",
+      "part": "Contributions",
+      "author": "Erica Whyte",
+      "subtitle": "Essay + Speculative Fiction",
+      "images": [
+        "erica-images"
+      ],
+      "file": "content/08-the-design-of-water.md"
+    },
+    {
+      "title": "Like a Labyrinth",
+      "slug": "like-a-labyrinth",
+      "order": 9,
+      "kind": "contribution",
+      "part": "Contributions",
+      "author": "Darian Razdar",
+      "images": [
+        "darian-stills"
+      ],
+      "file": "content/09-like-a-labyrinth.md"
+    },
+    {
+      "title": "Rhiza",
+      "slug": "rhiza",
+      "order": 10,
+      "kind": "contribution",
+      "part": "Contributions",
+      "author": "El Ekeko",
+      "images": [
+        "ekeko-images",
+        "ekeko-video"
+      ],
+      "file": "content/10-rhiza.md"
+    },
+    {
+      "title": "Intelligent Terrain",
+      "slug": "intelligent-terrain",
+      "order": 11,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 5,
+      "author": "Luisa Ji",
+      "summary": "This section situates *Intelligent Terrain* as a response to the intertwined crises of automation, ecology, and cultural displacement. It explores how AI, like invasive species, embeds itself into existing systems with often destructive consequences. The narrative of liberation through automation is shown to mask deeper precarity, as predictive algorithms reduce human agency by encouraging conformity to past patterns. Ecological metaphors highlight the material and relational costs of technological infrastructures—energy use, pollution, labour exploitation—while exposing how corporations shift responsibility onto individuals through recycling, carbon offsets, and self-regulation. The pandemic’s retreat into the woods becomes a parable of avoidance, revealing the loneliness of disengagement and the necessity of confronting the more-than-human directly. Ultimately, the text frames *Intelligent Terrain* as a program for navigating the tension between inhabiting the present world and resisting the impulse to escape it.",
+      "learning_outcome": "Participants will critically examine the entanglements between artificial intelligence, ecological systems, and cultural production, recognizing how narratives of efficiency, automation, and “progress” shape human behavior and identity. By engaging with theories of more-than-human intelligence and ecological responsibility, they will develop the ability to question predictive systems, resist reductive stories of technological inevitability, and imagine alternative practices grounded in lived experience and relational accountability.",
+      "images": [
+        "it-1",
+        "it-2",
+        "it-3",
+        "it-4",
+        "it-9"
+      ],
+      "file": "content/11-intelligent-terrain.md"
+    },
+    {
+      "title": "Crafts in an Ecological Crisis",
+      "slug": "crafts-in-an-ecological-crisis",
+      "order": 12,
+      "kind": "module",
+      "part": "Modules",
+      "module_number": 6,
+      "author": "Luisa Ji",
+      "summary": "*Crafts in an Ecological Crisis* explores the role of artists in a world where ecological collapse, automation, and inherited systems of inequality shape our futures. Drawing on Jean-Baptiste Fressoz’s history of technological risk and John Borrows’ writing on entanglement, the text argues that artists cannot approach the world as a clean slate but must instead work within legacies of settlement, displacement, and ecological precarity. Examples such as Kyungah Ham’s border-crossing craft practices and lived encounters with invasive species like wild parsnip highlight the complexities of belonging, value, and coexistence. The essay critiques the demand for artists to “prove their value” under systems of extraction and spectacle, pointing to how arts risk being reduced to propaganda or market image-making. Instead, it advocates for uncomfortable yet generative engagements with the more-than-human world—whether in landscapes, farms, or AI systems—seeking practices that complicate, resist, and reimagine what it means to craft in crisis.",
+      "learning_outcome": "Through this module, participants will learn to critically examine how artistic value is framed within systems of extraction, spectacle, and automation, and to situate their own practices within histories of settlement, displacement, and ecological crisis. They will explore more-than-human perspectives by engaging with landscapes, invasive species, and AI not as neutral backdrops or tools, but as entangled actors that complicate human-centered approaches to craft. By reflecting on the risks of residencies and other transactional models of cultural production, participants will be encouraged to imagine alternative ways of working that embrace discomfort, generosity, and relationality. Ultimately, they will be able to articulate how art might resist the reduction of storytelling to “storyselling” and instead foster deeper connections across ecological, cultural, and technological domains.",
+      "images": [
+        "willow-3",
+        "willow-4"
+      ],
+      "file": "content/12-crafts-in-an-ecological-crisis.md"
+    },
+    {
+      "title": "New Metaphors for Living Among Unfamiliar Intelligences",
+      "slug": "new-metaphors",
+      "order": 13,
+      "kind": "reflection",
+      "part": "Reflections",
+      "author": "Luisa Ji",
+      "summary": "This essay explores new metaphors for living among intelligences beyond the human by reflecting on research at Crawford Lake, a proposed “golden spike” for the Anthropocene. Sediment layers reveal how human interventions disrupted once-cyclical rhythms, culminating in nuclear fallout as a zero point of human impact. The text draws parallels with artificial intelligence, whose development echoes histories of progress, exploitation, and control. By examining legal personhood for natural systems, the contradictions of “ghost logic” in algorithmic design, and community conversations around AI, the essay questions dominant narratives of progress and ownership. Instead, it calls for collective stewardship, alternative moral positions, and a recognition of intelligences outside human boundaries—challenging the commodification of skills and art in an age where AI increasingly replicates and replaces them.",
+      "images": [
+        "mon-1",
+        "mon-2",
+        "mon-3",
+        "mon-4"
+      ],
+      "file": "content/13-new-metaphors.md"
+    },
+    {
+      "title": "More-than-Human AI: Research Outcomes in Wakefield, Quebec",
+      "slug": "more-than-human-ai",
+      "order": 14,
+      "kind": "reflection",
+      "part": "Reflections",
+      "author": "Luisa Ji",
+      "images": [
+        "willow-1",
+        "willow-2",
+        "paf-show-1",
+        "paf-show-2",
+        "paf-hannah-1",
+        "paf-hannah-2"
+      ],
+      "file": "content/14-more-than-human-ai.md"
+    },
+    {
+      "title": "Colophon",
+      "slug": "colophon",
+      "order": 15,
+      "kind": "back-matter",
+      "part": "Back matter",
+      "file": "content/15-colophon.md"
+    }
+  ]
+}

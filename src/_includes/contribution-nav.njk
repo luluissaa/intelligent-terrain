@@ -1,0 +1,11 @@
+{% set around = collections.sections | neighbours(page.url) %}
+<nav class="prev-next" aria-label="Previous and next">
+  {% if around.previous %}
+  {% set s = around.previous %}
+  <a href="{{ s.url | url }}" rel="prev"><span class="direction">Previous{% if s.data.kind == "module" %} module{% endif %}</span>{% if s.data.module_number %}{{ s.data.module_number }}. {% endif %}{{ s.data.title }}{% if s.data.kind == "contribution" and contributions[slug].layout == "visual" %}<span class="by">by {{ s.data.author }}</span>{% endif %}</a>
+  {% endif %}
+  {% if around.next %}
+  {% set s = around.next %}
+  <a class="next" href="{{ s.url | url }}" rel="next"><span class="direction">Next{% if s.data.kind == "module" %} module{% endif %}</span>{% if s.data.module_number %}{{ s.data.module_number }}. {% endif %}{{ s.data.title }}</a>
+  {% endif %}
+</nav>

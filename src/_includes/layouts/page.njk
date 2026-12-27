@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+---
+{# The page type comes from `kind` in the text's front matter; contributions
+   name theirs in _data/contributions.json. Keep this include outside any
+   if-block: Nunjucks drops pages with images when it is inside one. #}
+{% set chapter = content | chapter(figures[slug]) %}
+{% set pageType = contributions[slug].layout or ("chapter" if kind == "module" or kind == "reflection" else "text") %}
+{% include pageType + ".njk" %}

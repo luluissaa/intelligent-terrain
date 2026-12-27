@@ -1,0 +1,52 @@
+{
+  "ferality": [
+    {
+      "before": "In June 2024, I visited Iceland",
+      "file": "lupine-1.jpg",
+      "alt": "Purple lupines on a shoreline in Iceland under a wide blue sky",
+      "caption": "Lupines on the shore, Iceland, June 2024."
+    },
+    {
+      "captionFrom": "Massive mutant goldfish",
+      "file": "goldfish.jpg",
+      "alt": "Dozens of orange goldfish in a shallow pond",
+      "credit": "Swan Lake, Markham. nuthatchnicole, iNaturalist, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
+    },
+    {
+      "captionFrom": "Burmese pythons, once exotic pets",
+      "file": "python.jpg",
+      "alt": "A Burmese python coiled in a tree",
+      "credit": "Rodney Cammauf, Everglades NPS, via Wikimedia Commons, public domain"
+    },
+    {
+      "captionFrom": "Wild parsnips, escapees",
+      "file": "parsnip.jpg",
+      "alt": "Wild parsnip flowering beside a gravel verge, Antigonish, Nova Scotia",
+      "credit": "Antigonish, Nova Scotia. Z3lvs, via Wikimedia Commons, CC0"
+    }
+  ],
+  "permeable-bodies": [
+    {
+      "before": "In the early 1980s, economic planner Chen Yun",
+      "file": "shenzhen-1.jpg",
+      "alt": "Hazy orange sunset over the Shenzhen skyline",
+      "caption": "Shenzhen at dusk."
+    }
+  ],
+  "intelligent-terrain": [
+    {
+      "before": "<strong>Intelligent Terrain</strong> emerges here",
+      "file": "it-2.jpg",
+      "alt": "Hands holding a leaf skeleton in a notebook on the forest floor",
+      "caption": "Field notes, Intelligent Terrain residency."
+    }
+  ],
+  "more-than-human-ai": [
+    {
+      "before": "A dam controls the flow of water.",
+      "file": "willow-1.jpg",
+      "alt": "People planting willow at Ferme Lanthorn under a cloudy sky",
+      "caption": "Ferme Lanthorn, Wakefield, May 2024."
+    }
+  ]
+}

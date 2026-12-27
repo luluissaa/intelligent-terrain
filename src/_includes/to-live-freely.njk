@@ -1,0 +1,10 @@
+<article class="freely">
+  <header>
+    <h1>{{ title }}</h1>
+    <p class="contribution-subtitle">{{ subtitle }}</p>
+    <p class="contribution-author">{{ author }}</p>
+  </header>
+  {{ content | toLiveFreely(contributions[slug]) | safe }}
+  {% include "bio.njk" %}
+  {% include "contribution-nav.njk" %}
+</article>

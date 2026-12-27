@@ -1,0 +1,23 @@
+{
+  "description": "Six modules and four contributions on land, technology and the intelligences we live among, from residencies in Iceland, Shenzhen and Wakefield, Quebec.",
+  "blurbs": {
+    "call-of-the-void": "The philosophical foundations of our relationship with AI, through the Greek distinction between phusis and techne.",
+    "ferality": "Pandemic fantasies of escape, invasive species, and the lupine in Iceland: who is valued, and only when convenient.",
+    "rot-and-decay": "The “Rotting 20s”: digital fatigue, predictive algorithms, aestheticized nostalgia.",
+    "permeable-bodies": "From the circle drawn around Shenzhen to the promise of the clean slate.",
+    "intelligent-terrain": "How AI, like invasive species, embeds itself into existing systems.",
+    "crafts-in-an-ecological-crisis": "The role of artists amid ecological collapse, automation and inherited inequality."
+  },
+  "kinds": {
+    "to-live-freely": "Reflections on Intelligent Terrain, 2024",
+    "the-design-of-water": "Essay + Speculative Fiction",
+    "like-a-labyrinth": "Essay + film",
+    "rhiza": "Visual work"
+  },
+  "strip": [
+    { "file": "willow-1.jpg", "alt": "People planting willow at Ferme Lanthorn under a cloudy sky", "caption": "Ferme Lanthorn, Wakefield, May 2024." },
+    { "file": "it-2.jpg", "alt": "Hands holding a leaf skeleton in a notebook on the forest floor", "caption": "Field notes, Intelligent Terrain residency." },
+    { "file": "shenzhen-1.jpg", "alt": "Hazy orange sunset over the Shenzhen skyline", "caption": "Shenzhen at dusk." },
+    { "file": "rhiza-1.jpg", "alt": "Coloured light projected onto a patch of grass at night", "caption": "<em>Rhiza</em> (2024), El Ekeko." }
+  ]
+}

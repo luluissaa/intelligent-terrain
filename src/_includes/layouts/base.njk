@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} — {% endif %}{{ site.title }}: {{ site.subtitle }}</title>
+{% if description %}<meta name="description" content="{{ description }}">{% endif %}
+{% if published === false or noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ '/assets/fonts.css' | url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
+<script src="{{ '/assets/menu.js' | url }}" defer></script>
+<script src="{{ '/assets/chapter.js' | url }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% set isHome = page.url == "/" %}
+{% set hasMarginNotes = kind == "module" or kind == "reflection" %}
+<header class="site-header{% if not isHome %} chapter-header{% endif %}">
+  <a class="wordmark" href="{{ '/' | url }}">{{ site.title }}</a>
+  {% if kind %}<p class="running-head">{{ contributions[slug].runningHead or title }}</p>{% endif %}
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+    <span class="visually-hidden">Menu</span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+  </button>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+    <a href="{{ '/' | url }}#contents">Contents</a>
+    {% if hasMarginNotes %}
+    <a href="#notes">Notes</a>
+    <button class="print-button underlined" type="button" hidden>PDF of this chapter</button>
+    <div class="menu-modules">
+      <p class="label">{{ part }}</p>
+      {% for m in collections.sections | ofKind(kind) %}
+      <a href="{{ m.url | url }}"{% if m.url == page.url %} aria-current="page"{% endif %}>{% if m.data.module_number %}{{ m.data.module_number }}. {% endif %}{{ m.data.title }}</a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <a href="{{ '/contributors/' | url }}"{% if page.url == "/contributors/" %} class="underlined" aria-current="page"{% endif %}>Contributors</a>
+    {% if isHome %}<a href="#about">About</a>{% endif %}
+    {% if kind != "contribution" %}<a{% if isHome %} class="underlined"{% endif %} href="{{ '/print/' | url }}">Download PDF</a>{% endif %}
+    {% endif %}
+  </nav>
+</header>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+{% if not isHome %}
+<footer class="site-footer chapter-footer">
+  <div class="footer-inner">
+    <div class="footer-credit">
+      <p><em>{{ site.title }}: {{ site.subtitle }}</em> · {{ site.credit }}, {{ site.place }}</p>
+      <p>With support from {{ funders | join(", ", "name") }}</p>
+      {% if slug != "colophon" %}{{ funders | logos | safe }}{% endif %}
+    </div>
+    <a href="{{ '/colophon/' | url }}">Colophon</a>
+  </div>
+</footer>
+{% else %}
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-credit">
+      <p class="footer-title"><em>{{ site.title }}: {{ site.subtitle }}</em></p>
+      <p>{{ site.credit }}, {{ site.place }}</p>
+      <p>With support from {{ funders | join(", ", "name") }}</p>
+      {% if slug != "colophon" %}{{ funders | logos | safe }}{% endif %}
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a class="underlined" href="{{ '/print/' | url }}">Download printable PDF</a>
+      <a href="{{ '/colophon/' | url }}">Colophon</a>
+      <a href="https://ukaiprojects.com">ukaiprojects.com</a>
+    </nav>
+  </div>
+</footer>
+{% endif %}
+</body>
+</html>

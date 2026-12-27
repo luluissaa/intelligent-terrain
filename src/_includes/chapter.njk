@@ -1,0 +1,42 @@
+{# Modules, and the Reflections: same page without number or learning outcome. #}
+{% set siblings = collections.sections | ofKind(kind) %}
+<div class="chapter-grid">
+  <nav class="rail" aria-label="{{ part }}">
+    <p class="label">{{ part }}</p>
+    {% for m in siblings %}
+    <a href="{{ m.url | url }}"{% if m.url == page.url %} aria-current="page"{% endif %}>{% if m.data.module_number %}{{ m.data.module_number }}. {% endif %}{{ m.data.title }}</a>
+    {% endfor %}
+  </nav>
+
+  <article class="chapter margin-notes {{ kind }}">
+    <h1>{% if module_number %}{{ module_number }}. {% endif %}{{ title }}</h1>
+    <p class="meta">{{ author }} · {% if module_number %}Module {{ module_number }} of {{ siblings.length }}{% else %}{{ part }}{% endif %} · about {{ chapter.minutes }} minutes</p>
+    {% if summary %}<div class="lead">{{ summary | markdown | safe }}</div>{% endif %}
+
+    {% if learning_outcome %}
+    <section class="learning-outcome" aria-labelledby="outcome-heading">
+      <h2 id="outcome-heading">Learning Outcome:</h2>
+      {{ learning_outcome | markdown | safe }}
+    </section>
+    {% endif %}
+
+    <p class="asterism" aria-hidden="true">*</p>
+
+    <div class="body">{{ chapter.body | safe }}</div>
+
+    {% if kind == "module" %}
+    <nav class="prev-next" aria-label="Previous and next module">
+      {% for m in siblings %}{% if m.data.module_number == module_number - 1 %}
+      <a href="{{ m.url | url }}" rel="prev"><span class="direction">Previous</span>← {{ m.data.module_number }}. {{ m.data.title }}</a>
+      {% endif %}{% endfor %}
+      {% for m in siblings %}{% if m.data.module_number == module_number + 1 %}
+      <a class="next" href="{{ m.url | url }}" rel="next"><span class="direction">Next</span>{{ m.data.module_number }}. {{ m.data.title }} →</a>
+      {% endif %}{% endfor %}
+    </nav>
+    {% else %}
+    {% include "contribution-nav.njk" %}
+    {% endif %}
+
+    {% include "endmatter.njk" %}
+  </article>
+</div>

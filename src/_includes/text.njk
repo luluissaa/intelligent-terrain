@@ -1,0 +1,8 @@
+{# Front and back matter: Introduction, Editor's Introduction, Colophon. #}
+<article class="text-page {{ slug }}">
+  <h1>{{ title }}</h1>
+  {% if author %}<p class="contribution-author">{{ author }}</p>{% endif %}
+  <div class="body">{{ chapter.body | withFunderLogos(funders) | safe }}</div>
+  {% include "endmatter.njk" %}
+  {% if published !== false %}{% include "contribution-nav.njk" %}{% endif %}
+</article>

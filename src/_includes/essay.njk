@@ -1,0 +1,36 @@
+{% set setup = contributions[slug] %}
+<article class="chapter-grid essay">
+  <div class="essay-head">
+    <h1>{{ title }}</h1>
+    {% if subtitle %}<p class="contribution-subtitle">{{ subtitle }}</p>{% endif %}
+    <p class="contribution-author">{{ author }}</p>
+    {% if setup.hero %}
+    <figure>
+      {% picture setup.hero.file, setup.hero.alt, "(min-width: 760px) 680px, 100vw", true %}
+      <figcaption>{{ setup.hero.caption | safe }}</figcaption>
+    </figure>
+    {% endif %}
+    {% if setup.film %}
+    <a class="film-link" href="{{ setup.film.url }}">
+      <span><span class="film-title">Watch the film</span> <span class="film-description">{{ setup.film.description | safe }}</span></span>
+      <span class="film-open">Open <span aria-hidden="true">↗</span></span>
+    </a>
+    {% endif %}
+    <p class="asterism" aria-hidden="true">*</p>
+  </div>
+
+  <nav class="rail" aria-label="In this essay">
+    <p class="label">In this essay</p>
+    {% for s in chapter.sections %}
+    <a href="#{{ s.id }}">{{ s.title | safe }}</a>
+    {% endfor %}
+    <a href="#notes">{{ chapter.notesHeading }}</a>
+  </nav>
+
+  <div class="chapter essay-text">
+    <div class="body">{{ chapter.body | safe }}</div>
+    {% include "endmatter.njk" %}
+    {% include "bio.njk" %}
+    {% include "contribution-nav.njk" %}
+  </div>
+</article>

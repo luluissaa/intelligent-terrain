@@ -1,0 +1,12 @@
+{% if chapter.notes %}
+<section id="notes" class="notes" aria-labelledby="notes-heading">
+  <h2 id="notes-heading">{{ chapter.notesHeading }}</h2>
+  {{ chapter.notes | safe }}
+</section>
+{% endif %}
+{% if chapter.bibliography %}
+<section class="bibliography" aria-labelledby="bibliography-heading">
+  <h2 id="bibliography-heading">Bibliography</h2>
+  {{ chapter.bibliography | safe }}
+</section>
+{% endif %}

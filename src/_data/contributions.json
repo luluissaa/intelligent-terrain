@@ -1,0 +1,56 @@
+{
+  "to-live-freely": {
+    "layout": "to-live-freely",
+    "runningHead": "To Live Freely",
+    "frames": [
+      "jerrold-1.jpg",
+      "jerrold-2.jpg",
+      "jerrold-3.jpg",
+      "jerrold-4.jpg",
+      "jerrold-5.jpg",
+      "jerrold-6.jpg",
+      "jerrold-7.jpg"
+    ],
+    "lenticular": "jerrold-4.jpg",
+    "framesAlt": "Seven video frames of a woman in a plum turtleneck speaking to camera, layered so her outline doubles and drifts like a ghost",
+    "framesCaption": "Seven frames from Jerrold McGrath’s video, layered and cycling like a lenticular print."
+  },
+  "the-design-of-water": {
+    "layout": "essay"
+  },
+  "like-a-labyrinth": {
+    "layout": "essay",
+    "hero": {
+      "file": "labyrinth.jpg",
+      "alt": "Bare branches lit white against a black night",
+      "caption": "Image still from <em>Like a Labyrinth</em> (2024)"
+    },
+    "film": {
+      "url": "https://vimeo.com/944991498",
+      "description": "<em>Like a Labyrinth</em> (2024), on Vimeo"
+    }
+  },
+  "rhiza": {
+    "layout": "visual",
+    "runningHead": "Contributions",
+    "hero": {
+      "file": "rhiza-1.jpg",
+      "alt": "Coloured light projected onto a rectangle of grass in a field at night, a forested hill and stars behind",
+      "caption": "Image still from <em>Rhiza</em> (2024)"
+    },
+    "stills": [
+      {
+        "file": "rhiza-2.jpg",
+        "alt": "Orange and green light projected onto grass under a dark, starry sky"
+      },
+      {
+        "file": "rhiza-3.jpg",
+        "alt": "Violet and red light flowing across a slope of grass, bare branches against a blue night sky above"
+      },
+      {
+        "file": "rhiza-4.jpg",
+        "alt": "Swirls of yellow, green and orange light on tangled grass, a dark forested hill behind"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{% set setup = contributions[slug] %}
+<article class="visual">
+  <h1>{{ title }}</h1>
+  <p class="contribution-author">{{ author }}</p>
+  <figure>
+    {% picture setup.hero.file, setup.hero.alt, "(min-width: 960px) 896px, 100vw", true %}
+    <figcaption>{{ setup.hero.caption | safe }}</figcaption>
+  </figure>
+  <div class="stills">
+    {% for still in setup.stills %}
+    {% picture still.file, still.alt, "(min-width: 960px) 283px, 33vw" %}
+    {% endfor %}
+  </div>
+  <div class="stills-caption">{{ content | safe }}</div>
+  {% include "bio.njk" %}
+  {% include "contribution-nav.njk" %}
+</article>
