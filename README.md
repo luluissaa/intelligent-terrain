@@ -1,6 +1,6 @@
 # Intelligent Terrain: More-than-Human AI
 
-The website and printable booklet of the reader *Intelligent Terrain: More-than-Human AI*, edited by Luisa Ji and Willem Deisinger. Luisa Ji in co-production with UKAI Projects, Toronto, with support from the Canada Council for the Arts.
+The website and printable booklet of the reader *Intelligent Terrain: More-than-Human AI*, edited by Luisa Ji, Willem Deisinger and Jerrold McGrath. Luisa Ji in co-production with UKAI Projects, Toronto, with support from the Canada Council for the Arts.
 
 Texts © 2026 the authors. All rights reserved. Image credits are on the site.
 

@@ -7,7 +7,7 @@ part: Back matter
 
 **Intelligent Terrain: More-than-Human AI**
 
-Edited by Luisa Ji and Willem Deisinger
+Edited by Luisa Ji, Willem Deisinger, Jerrold McGrath
 
 Luisa Ji in co-production with UKAI Projects, Toronto, 2026
 
@@ -29,7 +29,7 @@ Ferality images via Wikimedia Commons: Burmese python, Rodney Cammauf / Everglad
 
 This project and its development took place near Wakefield, Quebec, on the unceded territory of the Algonquin Anishinaabe Nation, and in Toronto, the traditional territory of many nations, including the Mississaugas of the Credit, the Anishnabeg, the Chippewa, the Haudenosaunee and the Wendat peoples. The technologies considered in this reader are also born of land, water and sky. We acknowledge the peoples who have cared for these lands and waters, and who continue to do so.
 
-Intelligent Terrain: More-than-Human AI was developed through residencies and programs with Ferme Lanthorn, Wakefield, Quebec, and co-producer UKAI Projects. The project is made possible with support from Canadian Museum of Nature Archive, PAF, Hannah Ranger, Rachel Gray, and Willem Deisinger.
+Intelligent Terrain: More-than-Human AI was developed through residencies and programs with Ferme Lanthorn, Wakefield, Quebec, and co-producer UKAI Projects. The project's learning and prototyping components are made possible with support from the Canadian Museum of Nature Archive, Muraï Céramique, Place des Artistes de Farrellton/Farrellton Artists’ Space, Hannah Ranger, Willem Deisinger, Rachel Gray, Maurice Jones, François Quévillon, Jerrold McGrath, and Kasra Goodarznezhad.
 
 {{funder-logos}}
 

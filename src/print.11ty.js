@@ -92,7 +92,7 @@ ${runningHeads}
   <section class="book-title">
     <h1>${site.title}</h1>
     <p class="subtitle">${site.subtitle}</p>
-    <p class="book-editors">Edited by ${site.editors.join(" and ")}</p>
+    <p class="book-editors">Edited by ${site.editors.join(", ")}</p>
     <p class="book-imprint">${site.credit}<br>${site.place}, ${site.year}</p>
   </section>
   <nav class="book-contents" aria-labelledby="book-contents-heading">
