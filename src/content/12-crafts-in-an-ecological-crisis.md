@@ -44,7 +44,7 @@ Early discussions with Ferme Lanthorn raised the example of sharing land with th
 
 This becomes an opening to examine the blueprints we inherit—what futures are imagined for us, and what “better” has historically meant. Many contributors to this program came from immigrant, diasporic, or settler backgrounds, drawing attention to how nature is both commodified and weaponized to extract value. My parents, for example, came to Canada after a gruelling evaluation process based on age, language skills, professional merit, and perceived ability to contribute to society. Much like the purple lupines in Iceland—introduced for soil restoration but now deemed invasive—they were invited only once they had proven themselves valuable.
 
-This pattern repeats in the arts. As resources dwindle and automation surges through investments in AI, artists are asked to *prove their value* in ways that echo colonial governments’ recruitment of immigrants as assets in claiming land. Increasingly, the arts are reduced to image-making, absorbed into propaganda, marketing, deception, and spectacle. As philosopher Byung-Chul Han warns in *The Crisis of Narration*, “storytelling has become storyselling.”[^6]
+This pattern repeats in the arts. As resources dwindle and automation surges through investments in AI, artists are asked to *prove their value* in ways that echo colonial governments’ recruitment of immigrants as assets in claiming land. Increasingly, the arts are reduced to image-making, absorbed into propaganda, marketing, deception, and spectacle. As philosopher Byung-Chul Han warns in *The Crisis of Narration*, “Storytelling is storyselling.”[^6]
 
 Observing multiple iterations of Intelligent Terrain and artists taking residency in spaces makes it evident that many arrive with the goal of staying productive. We are told: *AI will save us. AI will destroy us.* All AI art is *about* AI; all environmentally conscious art is *about* the environment. These works hover above urgent issues but often dissolve into forgettable spectacles. If artists must prove our value in times of crisis, what are the alternatives to appeasing the very powers making our lives precarious and our landscapes uninhabitable?
 
@@ -65,7 +65,7 @@ And yet, it is precisely in sitting with these complications—acknowledging sys
 [^3]: Kyungah Ham, *What you see is the unseen / Chandeliers for Five Cities* (2015–17), North Korean hand embroidery, silk threads on cotton; material credits as listed in Pace Gallery, *Ham Kyungah* (Hong Kong, 2018), https://www.pacegallery.com/exhibitions/ham-kyungah/. See also “<span lang="ko">함경아 | 리움, 작가를 만나다 #25</span>” [Ham Kyungah | Leeum, Meet the Artist #25], Leeum Museum of Art, March 31, 2022, YouTube video, 17:23, https://www.youtube.com/watch?v=BDnDV51Ewh0.
 [^4]: “From Venice to London: The Movement of Glass Technology,” *Illuminating Objects*, The Courtauld, https://sites.courtauld.ac.uk/illuminating-objects/illuminating-objects-home/filigree-drinking-glasses/venice-london-movement-glass-technology/.
 [^5]: Smithsonian American Art Museum, *Lino Tagliapietra in Retrospect: A Modern Renaissance in Glass*, exhibition, https://americanart.si.edu/node/55628.
-[^6]: Byung-Chul Han, *The Crisis of Narration*, trans. Daniel Steuer (Cambridge: Polity, 2024), [p. TK].
+[^6]: Byung-Chul Han, *The Crisis of Narration*, trans. Daniel Steuer (Cambridge: Polity, 2024), 5.
 
 ## Bibliography
 
