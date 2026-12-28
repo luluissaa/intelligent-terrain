@@ -62,7 +62,6 @@ figcaption { font-size: 15px; line-height: 1.5; color: var(--muted); }
 /* Home: hero */
 .hero { max-width: 1200px; margin: 0 auto; padding: 96px var(--gutter) 80px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-end; }
 .hero-text { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
-.hero-text .label { font-size: 15px; }
 .hero h1 { font-family: var(--display); font-weight: 300; font-size: clamp(64px, 8vw, 112px); line-height: 0.95; letter-spacing: -0.01em; }
 .subtitle { font-family: var(--display); font-style: italic; font-weight: 300; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; }
 .hero-description { margin-top: 8px; max-width: 34em; font-size: 19px; line-height: 1.6; color: var(--text-2); }
