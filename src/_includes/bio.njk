@@ -2,4 +2,5 @@
 <section class="bio" aria-labelledby="bio-heading">
   <h2 id="bio-heading" class="label">About the {{ "artist" if contributions[slug].layout == "visual" else "author" }}</h2>
   <p>{{ person.bio }}</p>
+  {% if person.website %}<p class="person-website"><a class="underlined" href="{{ person.website }}">{{ person.website | replace("https://", "") }}</a></p>{% endif %}
 </section>

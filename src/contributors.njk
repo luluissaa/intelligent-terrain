@@ -18,7 +18,7 @@ permalink: /contributors/
         <a class="work" href="{{ s.url | url }}">{{ s.data.title }}</a>
         {% endif %}{% endfor %}
       </div>
-      <div class="person-bio">{{ person.bio | markdown | safe }}</div>
+      <div class="person-bio">{{ person.bio | markdown | safe }}{% if person.website %}<p class="person-website"><a class="underlined" href="{{ person.website }}">{{ person.website | replace("https://", "") }}</a></p>{% endif %}</div>
     </div>
     {% endif %}{% endfor %}
   </section>

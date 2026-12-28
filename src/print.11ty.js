@@ -60,7 +60,7 @@ export async function render({ collections, site, contributors, contributions, f
     if (isContribution) {
       const person = this.named(contributors, d.author);
       const label = setup.layout === "visual" ? "artist" : "author";
-      parts.push(`<div class="bio"><h2 class="label">About the ${label}</h2><p>${person.bio.replace(/&/g, "&amp;")}</p></div>`);
+      parts.push(`<div class="bio"><h2 class="label">About the ${label}</h2><p>${person.bio.replace(/&/g, "&amp;")}</p>${person.website ? `<p>${person.website.replace("https://", "")}</p>` : ""}</div>`);
     }
 
     const byline = [

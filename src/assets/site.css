@@ -213,6 +213,9 @@ figcaption { font-size: 15px; line-height: 1.5; color: var(--muted); }
 .essay-head img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #000; }
 .essay-head figcaption { text-align: center; }
 .essay-head .asterism { margin: 44px 0; }
+/* Film stills keep their 16:9 frame, so the words in them are never cut. */
+.essay .body figure img, .book .like-a-labyrinth .body figure img, .book-section.like-a-labyrinth .body figure img { aspect-ratio: 16 / 9; }
+.person-website { margin-top: 12px; }
 .film-link { margin-top: 36px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; border: 1px solid var(--ink); }
 .film-title { display: block; font-family: var(--display); font-size: 24px; line-height: 1.3; }
 .film-description { font-size: 15px; color: var(--text-3); }

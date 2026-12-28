@@ -174,5 +174,42 @@
       "alt": "Bundles of freshly cut willow in a cart, people working behind",
       "caption": "Freshly cut willow, Ferme Lanthorn."
     }
+  ],
+  "like-a-labyrinth": [
+    {
+      "before": "All the while, holes appear",
+      "file": "labyrinth-g.jpg",
+      "alt": "Film still: a magnified circle of brown, veined matter on black, with the words “I used to enter as a hole”"
+    },
+    {
+      "before": "To understand the hole we must trace",
+      "file": "labyrinth-j.jpg",
+      "alt": "Film still: the words “I leave my edge behind, distance” in orange on black"
+    },
+    {
+      "before": "But is it really possible to breach",
+      "file": "labyrinth-l.jpg",
+      "alt": "Film still: a person in a bicycle helmet leaning into the camera in a green field, with the words “In case I am, too, integrated by chance”"
+    },
+    {
+      "before": "At any moment we may choose to leave",
+      "file": "labyrinth-p.jpg",
+      "alt": "Film still: a black bicycle helmet seen from ground level among dead leaves in a forest"
+    },
+    {
+      "before": "To body we must ask",
+      "file": "labyrinth-q.jpg",
+      "alt": "Film still: distant lights in a field at night, with the words “Where a complex system of pointing”"
+    },
+    {
+      "before": "Without body’s holes and edges",
+      "file": "labyrinth-c.jpg",
+      "alt": "Film still: a stream running through a bare forest, with the words “Do they know enough about body?”"
+    },
+    {
+      "before": "We know so little of Asterion",
+      "file": "labyrinth-n.jpg",
+      "alt": "Film still: the back of a helmeted head before farm sheds and a cloudy sky, with the words “Into the whole of which I never asked to be a part.”"
+    }
   ]
 }
