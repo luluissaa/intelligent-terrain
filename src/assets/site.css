@@ -170,9 +170,10 @@ figcaption { font-size: 15px; line-height: 1.5; color: var(--muted); }
   .chapter-grid { grid-template-columns: 200px minmax(0, 680px); }
 }
 /* A passage of the text set as a side note: in the margin when there is room, otherwise a small note in the column. */
-.aside-note { margin: 0 0 28px; padding: 2px 0 2px 16px; border-left: 1px solid var(--accent); font-size: 16px; line-height: 1.55; hyphens: manual; color: #444; }
+.aside-note { margin: 28px 0; padding: 2px 0 2px 16px; border-left: 1px solid var(--accent); font-size: 16px; line-height: 1.55; hyphens: manual; color: #444; }
 @media (min-width: 1160px) {
   .margin-notes .aside-note { float: right; clear: right; width: 240px; margin: 4px -288px 28px 0; padding: 0; border: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .margin-notes .aside-note + p { text-indent: 1.5em; }
 }
 .sidenote.is-open { display: block; margin: 10px 0; padding: 10px 14px; border-left: 1px solid var(--accent); background: var(--note-bg); color: #444; }
 

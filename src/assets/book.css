@@ -86,7 +86,7 @@
   .attribution { font-size: 9pt; color: #000; }
   .book .body blockquote:not(.epigraph) { margin: 4mm 0 4mm 7mm; font-size: 10pt; }
   .book .notes, .book .bibliography { margin-top: 9mm; font-size: 8.5pt; line-height: 1.4; }
-  .book .aside-note { margin: 0 0 4mm; padding: 0 0 0 4mm; border-left: 0.5pt solid #000; font-size: 8.5pt; line-height: 1.4; color: #000; }
+  .book .aside-note { margin: 4mm 0; padding: 0 0 0 4mm; border-left: 0.5pt solid #000; font-size: 8.5pt; line-height: 1.4; color: #000; }
   .book .notes li + li, .book .bibliography p + p { margin-top: 1.5mm; }
 
   .book figure { margin: 6mm 0; gap: 2mm; }

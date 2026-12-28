@@ -11,8 +11,6 @@ learning_outcome: "By the end of this module, participants will be able to criti
 ---
 Standing at the edge of a cliff, you glance over; the urge to jump echoes in your mind. The apocalypse is what's beyond that cliff—a ruined world beyond saving. It is a chance to end the mess we are in, a chance to start over. Stories of post-apocalyptic worlds are often told as warning signs for our society, but the idea of an end, the certainty of an end, speaks more to comfort than to unsettling. We stand at a threshold now with artificial intelligence: peering into a void that promises both dissolution and regeneration. The concept of an artificial superintelligence sustaining thought, reason, and “the ability to transform inputs into outputs, to get things done,”[^1] challenges human exceptionalism. We are staring into a void within which lies a monster we cannot yet name, but it goes much deeper into history and Western philosophy, a distinction between nature and everything else.
 
-## Notes from the Research Group
-
 <aside class="aside-note">
 
 "Nature is a Greek word," said Jerrold McGrath during a recent gathering of researchers exploring the notion of "more-than-human AI—by which we mean not what lies outside humanity, but the larger relational field in which the human is embedded." The word “nature” itself traces to how we define this relationship in the West. This group—myself, Erica Whyte, El Ekeko, Darian Razdar, Jerrold McGrath, Kasra Goodarznezhad, and Mary Ellis representing Ferme Lanthorn—convened to discuss how ancient concepts might illuminate our current technological moment.
