@@ -304,7 +304,6 @@ main:has(.freely) { overflow-x: clip; }
 /* Contributors */
 .people { max-width: 1080px; margin: 0 auto; padding: 96px var(--gutter); }
 .people h1 { font-family: var(--display); font-weight: 300; font-size: clamp(56px, 7vw, 88px); line-height: 1; }
-.people-intro { margin-top: 16px; font-size: 19px; color: var(--text-3); }
 .people section { margin-top: 64px; }
 .people h2 { margin-bottom: 16px; }
 .person { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px 48px; padding: 24px 0; border-top: 1px solid var(--rule); }
