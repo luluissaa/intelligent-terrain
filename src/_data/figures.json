@@ -23,6 +23,18 @@
       "file": "parsnip.jpg",
       "alt": "Wild parsnip flowering beside a gravel verge, Antigonish, Nova Scotia",
       "credit": "Antigonish, Nova Scotia. Z3lvs, via Wikimedia Commons, CC0"
+    },
+    {
+      "before": "Introduced for its nitrogen-fixing",
+      "file": "moss-stream.jpg",
+      "alt": "Bright green moss around a small spring in dry grass, Iceland",
+      "caption": "Moss around a spring, Iceland, June 2024."
+    },
+    {
+      "before": "The prolific spread that made lupines",
+      "file": "lupine-3.jpg",
+      "alt": "Lupines above a calm fjord under a grey sky, Iceland",
+      "caption": "Lupines by the water, Iceland, June 2024."
     }
   ],
   "permeable-bodies": [
@@ -45,6 +57,24 @@
       "file": "it-2.jpg",
       "alt": "Hands holding a leaf skeleton in a notebook on the forest floor",
       "caption": "Field notes, Intelligent Terrain residency."
+    },
+    {
+      "before": "Creative industries once thought immune",
+      "file": "it-1.jpg",
+      "alt": "A hand holding up a weathered branch in a sunlit forest",
+      "caption": "Intelligent Terrain residency."
+    },
+    {
+      "before": "The notion of machines as intelligent",
+      "file": "it-3.jpg",
+      "alt": "Two people crouching to photograph the forest floor with their phones",
+      "caption": "Looking closely, Intelligent Terrain residency."
+    },
+    {
+      "before": "During the COVID-19 pandemic, retreat",
+      "file": "it-9.jpg",
+      "alt": "People walking along a forest path, seen from behind",
+      "caption": "Into the woods, Intelligent Terrain residency."
     }
   ],
   "more-than-human-ai": [
@@ -53,6 +83,52 @@
       "file": "willow-1.jpg",
       "alt": "People planting willow at Ferme Lanthorn under a cloudy sky",
       "caption": "Ferme Lanthorn, Wakefield, May 2024."
+    },
+    {
+      "before": "Participants acknowledged",
+      "file": "paf-show-1.jpg",
+      "alt": "Visitors beside hanging projections in a bright studio space",
+      "caption": "Research showcase, Wakefield, May 2024."
+    },
+    {
+      "before": "Such demonstrations provided",
+      "file": "paf-show-2.jpg",
+      "alt": "A presenter beside a laptop speaking to visitors",
+      "caption": "An artist presenting at the research showcase, Wakefield, May 2024."
+    },
+    {
+      "before": "The project also sparked",
+      "file": "paf-hannah-1.jpg",
+      "alt": "People talking around a table covered with a red textile with white lace-like shapes",
+      "caption": "Looking at Hannah Ranger’s fibre work, May 2024."
+    },
+    {
+      "before": "Under the canopy of a willow dome",
+      "file": "willow-2.jpg",
+      "alt": "A person crouching among bent willow rods, another standing behind",
+      "caption": "Building with living willow, Ferme Lanthorn, May 2024."
+    }
+  ],
+  "rot-and-decay": [
+    {
+      "before": "Unlike a putrid pool of decaying matter",
+      "file": "misc-4.jpg",
+      "alt": "Wet forest floor with mossy fallen trunks and standing water",
+      "caption": "Wet forest, Wakefield, May 2024."
+    }
+  ],
+  "new-metaphors": [
+    {
+      "before": "Linear time is, of course",
+      "file": "mon-2.jpg",
+      "alt": "Residency participants among tall specimen cabinets",
+      "caption": "Collections at the Canadian Museum of Nature, April 2024."
+    },
+    {
+      "before": "Paradoxically, human intervention",
+      "file": "mon-4.jpg",
+      "alt": "Gloved hands lowering sample tubes into a steaming cryogenic container",
+      "caption": "In the laboratory, Canadian Museum of Nature, April 2024."
     }
   ]
 }
