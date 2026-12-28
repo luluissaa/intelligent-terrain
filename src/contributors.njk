@@ -6,7 +6,7 @@ permalink: /contributors/
 <div class="people">
   <h1>Contributors</h1>
 
-  {% for group in [["editors", "Editors"], ["contributors", "Contributors"], ["partners", "Research partners"]] %}
+  {% for group in [["editors", "Editors"], ["contributors", "Contributors"]] %}
   <section aria-labelledby="{{ group[0] }}">
     <h2 id="{{ group[0] }}" class="label">{{ group[1] }}</h2>
     {% for person in contributors %}{% if person.group == group[0] %}
