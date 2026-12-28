@@ -27,7 +27,7 @@ Ferality images via Wikimedia Commons: Burmese python, Rodney Cammauf / Everglad
 
 ## Acknowledgements
 
-[Land acknowledgement TK]
+This project and its development took place near Wakefield, Quebec, on the unceded territory of the Algonquin Anishinaabe Nation, and in Toronto, the traditional territory of many nations, including the Mississaugas of the Credit, the Anishnabeg, the Chippewa, the Haudenosaunee and the Wendat peoples. The technologies considered in this reader are also born of land, water and sky. We acknowledge the peoples who have cared for these lands and waters, and who continue to do so.
 
 Intelligent Terrain: More-than-Human AI was developed through residencies and programs with Ferme Lanthorn, Wakefield, Quebec, and co-producer UKAI Projects. The project is made possible with support from Canadian Museum of Nature Archive, PAF, Hannah Ranger, Rachel Gray, and Willem Deisinger.
 

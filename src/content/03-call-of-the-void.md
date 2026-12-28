@@ -90,9 +90,9 @@ The void calls, offering both bleak pessimism and possibility. In responding wit
 ## Notes
 
 [^1]: Anil Seth, “The Mythology of Conscious AI,” *Noema*, January 14, 2026, https://www.noemamag.com/the-mythology-of-conscious-ai/.
-[^2]: Gerard Naddaf, *The Greek Concept of Nature* (Albany: State University of New York Press, 2005), [p. TK].
-[^3]: Naddaf, *Greek Concept of Nature*, [p. TK].
-[^4]: Plato, *Laws* 10.889a–d, trans. Trevor J. Saunders (London: Penguin Classics, 2004), [p. TK]; quoted in Naddaf, *Greek Concept of Nature*, [p. TK].
+[^2]: Gerard Naddaf, *The Greek Concept of Nature* (Albany: State University of New York Press, 2005), 20.
+[^3]: Naddaf, *Greek Concept of Nature*, 20.
+[^4]: Plato, *Laws* 10.889a–d, trans. Trevor J. Saunders (London: Penguin Classics, 2004), [p. TK]; quoted in Naddaf, *Greek Concept of Nature*, 33.
 [^5]: Eugene Thacker, *In the Dust of This Planet*, Horror of Philosophy, vol. 1 (Winchester, UK: Zero Books, 2011), 4–6.
 [^6]: François Laruelle, “On the Black Universe: In the Human Foundations of Color,” in Daniel Colucciello Barber, Alexander R. Galloway, Nicola Masciandaro, and Eugene Thacker, *Dark Nights of the Universe* (Miami: [NAME] Publications, 2013), [p. TK]. First published as “Du noir univers,” *La Décision philosophique*, 1988.
 [^7]: Sook-Jeong Jo, “Tide and Time: Korean Fishermen’s Traditional Knowledge of *Multtae* in Gomso Bay,” *International Journal of Intangible Heritage* 13 (2018): 206–21.

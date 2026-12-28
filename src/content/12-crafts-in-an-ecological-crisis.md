@@ -69,7 +69,7 @@ And yet, it is precisely in sitting with these complications—acknowledging sys
 
 ## Bibliography
 
-Borrows, John. Foreword to *Entangled Territorialities: Negotiating Indigenous Lands in Australia and Canada*, edited by Françoise Dussart and Sylvie Poirier, vii–x [pp. TK]. Toronto: University of Toronto Press, 2017.
+Borrows, John. Foreword to *Entangled Territorialities: Negotiating Indigenous Lands in Australia and Canada*, edited by Françoise Dussart and Sylvie Poirier, vii–xiv. Toronto: University of Toronto Press, 2017.
 
 Fressoz, Jean-Baptiste. *Happy Apocalypse: A History of Technological Risk*. Translated by David Broder. London: Verso, 2024.
 
