@@ -107,6 +107,12 @@
       "file": "willow-2.jpg",
       "alt": "A person crouching among bent willow rods, another standing behind",
       "caption": "Building with living willow, Ferme Lanthorn, May 2024."
+    },
+    {
+      "before": "Through this process, AI emerged",
+      "file": "paf-hannah-2.jpg",
+      "alt": "A phone filming a magnified web of white fibres on red felt",
+      "caption": "Hannah Ranger’s fibre work under magnification, May 2024."
     }
   ],
   "rot-and-decay": [
@@ -115,6 +121,24 @@
       "file": "misc-4.jpg",
       "alt": "Wet forest floor with mossy fallen trunks and standing water",
       "caption": "Wet forest, Wakefield, May 2024."
+    },
+    {
+      "before": "The ghost stories and creepypastas",
+      "file": "misc-1.jpg",
+      "alt": "Dark conifers in fog behind dried seed heads",
+      "caption": "Treeline in fog."
+    },
+    {
+      "before": "In the back of my mind",
+      "file": "misc-2.jpg",
+      "alt": "Moss on weathered concrete slabs behind bare stalks",
+      "caption": "Moss on concrete."
+    },
+    {
+      "before": "The internet feels a little bit like",
+      "file": "misc-3.jpg",
+      "alt": "A heap of dead stalks and grass collapsed over dark water",
+      "caption": "Dead brush over standing water."
     }
   ],
   "new-metaphors": [
@@ -129,6 +153,32 @@
       "file": "mon-4.jpg",
       "alt": "Gloved hands lowering sample tubes into a steaming cryogenic container",
       "caption": "In the laboratory, Canadian Museum of Nature, April 2024."
+    },
+    {
+      "before": "Artificial intelligence, now pinned down",
+      "file": "mon-1.jpg",
+      "alt": "Storage aisle with tall shelves of fossils and two dinosaur-like models",
+      "caption": "Collections storage, Canadian Museum of Nature, April 2024."
+    },
+    {
+      "before": "What do we surrender when",
+      "file": "mon-3.jpg",
+      "alt": "A hand searching through an open drawer of labelled specimen files",
+      "caption": "Opening the specimen files, Canadian Museum of Nature, April 2024."
+    }
+  ],
+  "crafts-in-an-ecological-crisis": [
+    {
+      "before": "We often think of the value of craft",
+      "file": "willow-4.jpg",
+      "alt": "A woven willow basket on a table beside bundles of cut willow",
+      "caption": "Willow basket and cut willow, Ferme Lanthorn."
+    },
+    {
+      "before": "Early discussions with Ferme Lanthorn",
+      "file": "willow-3.jpg",
+      "alt": "Bundles of freshly cut willow in a cart, people working behind",
+      "caption": "Freshly cut willow, Ferme Lanthorn."
     }
   ]
 }
