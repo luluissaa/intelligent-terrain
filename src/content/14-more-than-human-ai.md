@@ -82,7 +82,7 @@ Returning to work with soil, plants, and ecosystems is not a nostalgic retreat i
 ## Notes
 
 [^1]: Robin Wall Kimmerer, *Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants* (Minneapolis: Milkweed Editions, 2013), 175–201.
-[^2]: James Bridle, *Ways of Being: Animals, Plants, Machines: The Search for a Planetary Intelligence* (London: Allen Lane, 2022), [p. TK].
+[^2]: James Bridle, *Ways of Being: Animals, Plants, Machines: The Search for a Planetary Intelligence* (London: Allen Lane, 2022).
 
 ## Bibliography
 

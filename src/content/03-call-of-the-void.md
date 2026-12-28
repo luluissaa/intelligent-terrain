@@ -94,7 +94,7 @@ The void calls, offering both bleak pessimism and possibility. In responding wit
 [^3]: Naddaf, *Greek Concept of Nature*, 20.
 [^4]: Plato, *Laws* 10.889a–d, trans. Trevor J. Saunders (London: Penguin Classics, 2004); quoted in Naddaf, *Greek Concept of Nature*, 33.
 [^5]: Eugene Thacker, *In the Dust of This Planet*, Horror of Philosophy, vol. 1 (Winchester, UK: Zero Books, 2011), 4–6.
-[^6]: François Laruelle, “On the Black Universe: In the Human Foundations of Color,” in Daniel Colucciello Barber, Alexander R. Galloway, Nicola Masciandaro, and Eugene Thacker, *Dark Nights of the Universe* (Miami: [NAME] Publications, 2013), [p. TK]. First published as “Du noir univers,” *La Décision philosophique*, 1988.
+[^6]: François Laruelle, “On the Black Universe: In the Human Foundations of Color,” in Daniel Colucciello Barber, Alexander R. Galloway, Nicola Masciandaro, and Eugene Thacker, *Dark Nights of the Universe* (Miami: [NAME] Publications, 2013), 102. First published as “Du noir univers,” *La Décision philosophique*, 1988.
 [^7]: Sook-Jeong Jo, “Tide and Time: Korean Fishermen’s Traditional Knowledge of *Multtae* in Gomso Bay,” *International Journal of Intangible Heritage* 13 (2018): 206–21.
 [^8]: Anthropic, *System Card: Claude Sonnet 4.5* (Anthropic, September 2025), https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf.
 [^9]: Yuvan Aves, *Intertidal: A Coast and Marsh Diary* (New Delhi: Bloomsbury India, 2023), 33.

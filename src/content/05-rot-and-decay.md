@@ -64,7 +64,7 @@ On the flip side, does the cabbage dream of becoming useful, nutritious, and del
 [^1]: *Ghost in the Shell*, directed by Mamoru Oshii (Tokyo: Production I.G, 1995). The film, not the later *Stand Alone Complex* series.
 [^2]: OpenAI, “Where the Goblins Came From,” April 29, 2026, https://openai.com/index/where-the-goblins-came-from/.
 [^3]: Sandor Ellix Katz, *The Art of Fermentation: An In-Depth Exploration of Essential Concepts and Processes from Around the World* (White River Junction, VT: Chelsea Green, 2012); Sandor Ellix Katz, *Wild Fermentation: The Flavor, Nutrition, and Craft of Live-Culture Foods*, rev. and exp. ed. (White River Junction, VT: Chelsea Green, 2016).
-[^4]: Byung-Chul Han, *Infocracy: Digitalization and the Crisis of Democracy*, trans. Daniel Steuer (Cambridge: Polity, 2022), [p. TK].
+[^4]: Byung-Chul Han, *Infocracy: Digitalization and the Crisis of Democracy*, trans. Daniel Steuer (Cambridge: Polity, 2022), 4–5.
 
 ## Bibliography
 
