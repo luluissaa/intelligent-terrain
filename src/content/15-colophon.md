@@ -23,7 +23,7 @@ Texts © 2026 the authors. All rights reserved.
 
 Photographs: Antoine Simard-Legault, Luisa Ji and Erica Whyte, unless noted.
 
-Ferality images via Wikimedia Commons: Burmese python, Rodney Cammauf / Everglades National Park (public domain); goldfish, nuthatchnicole via iNaturalist (CC BY 4.0); wild parsnip, Z3lvs (CC0).
+Ferality images via Wikimedia Commons: Burmese python, Rodney Cammauf / Everglades National Park (public domain); wild parsnip, Z3lvs (CC0).
 
 ## Acknowledgements
 

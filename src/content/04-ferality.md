@@ -8,7 +8,7 @@ module_number: 2
 author: "Luisa Ji"
 summary: "During the COVID-19 pandemic, fantasies of escape—whether through rural relocation or digital immersion—revealed deep social divides in who could retreat and how. This shared narrative of resilience masked the burdens we carried with us, including the values we impose on both ecologies and cultures. Invasive species, once useful, are often recast as threats when they exceed their assigned function—mirroring how cultural workers and artists are valued only when economically or politically convenient. The lupine in Iceland, introduced to heal the land, becomes a metaphor for this shift: a once-heroic figure turned nuisance when it adapts too well. As AI reshapes cultural labour and monocultures dominate artistic production, the notion of ferality emerges as a critical framework. Feral beings—goldfish, parsnips, pigeons—thrive beyond human categories of usefulness or control. In a world of collapsing systems and shifting climates, ferality offers a way to understand survival without belonging, adaptation without approval, and cultural production that resists domestication."
 learning_outcome: "Participants will critically examine the concept of ferality as a framework for understanding ecological adaptation, cultural displacement, and the value systems that govern both natural and artistic life. By exploring case studies such as lupines in Iceland and parallels with cultural monocropping, learners will reflect on how resilience is selectively celebrated or vilified depending on socio-political and economic contexts. They will develop tools to question dominant narratives around “invasiveness,” “usefulness,” and “belonging” across environmental and cultural systems."
-images: ["lupine-1", "lupine-3", "lupine-4", "feral-python", "feral-goldfish", "feral-parsnip"]
+images: ["lupine-1", "lupine-3", "lupine-4", "feral-python", "feral-parsnip"]
 ---
 > “Precarious living is always an adventure.”  
 > — Anna Lowenhaupt Tsing, *The Mushroom at the End of the World*[^1]
@@ -53,7 +53,7 @@ The prolific spread that made lupines ideal for restoration is now the very trai
 
 ## Images of Ferality
 
-Massive mutant goldfish multiplying in Ontario waterways.[^9]
+[Massive mutant goldfish](https://utsc.utoronto.ca/news-events/breaking-research/ontarios-growing-goldfish-problem) multiplying in Ontario waterways.[^9]
 
 Burmese pythons, once exotic pets, now proliferating in the Everglades while endangered in their native habitats.[^10]
 
