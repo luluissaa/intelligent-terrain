@@ -102,6 +102,12 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addFilter("named", (people, name) => people.find((p) => p.name === name));
 
+  // Always add the path prefix. Eleventy's own filter skips it for Module 5,
+  // because /intelligent-terrain/ looks like the repository's prefix.
+  eleventyConfig.addFilter("url", (url) =>
+    url.startsWith("/") ? path.posix.join(pathPrefix, url) : url
+  );
+
   // Funder logos: in the footer, and where the Colophon says {{funder-logos}}.
   const logos = (funders) =>
     `<div class="funder-logos">${funders
