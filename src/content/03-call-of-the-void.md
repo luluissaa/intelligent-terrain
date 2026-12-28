@@ -13,7 +13,11 @@ Standing at the edge of a cliff, you glance over; the urge to jump echoes in you
 
 ## Notes from the Research Group
 
+<aside class="aside-note">
+
 "Nature is a Greek word," said Jerrold McGrath during a recent gathering of researchers exploring the notion of "more-than-human AI—by which we mean not what lies outside humanity, but the larger relational field in which the human is embedded." The word “nature” itself traces to how we define this relationship in the West. This group—myself, Erica Whyte, El Ekeko, Darian Razdar, Jerrold McGrath, Kasra Goodarznezhad, and Mary Ellis representing Ferme Lanthorn—convened to discuss how ancient concepts might illuminate our current technological moment.
+
+</aside>
 
 The Greeks discovered "nature" as *phusis*, a concept that would fundamentally shape Western thought. The Latin word *natura* translates from Greek *phusis*, influencing how we understand meaning and cosmology. In Homeric literature, *phusis* describes "the nature of a thing as it is realized, with all its properties." But this was not nature as a static object—it was nature as process, as becoming.
 
