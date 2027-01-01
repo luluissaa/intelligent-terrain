@@ -1,5 +1,5 @@
 ---
-title: "More-than-Human AI: Research Outcomes in Wakefield, Quebec"
+title: "More-than-Human AI: Research Outcomes in Wakefield, Québec"
 slug: "more-than-human-ai"
 order: 14
 kind: "reflection"
@@ -65,7 +65,7 @@ A dam controls the flow of water. A beaver dam is transient—beavers eventually
 
 Yet, as property ownership stories go, the beaver shifts quickly from a majestic engineer to a liability. What if one sets foot on your land? What if it builds a dam? What if that dam breaches?
 
-Our modern notion of infrastructure rests on the promise of stability. But the world itself is becoming less predictable, even as our immediate lives grow more predictable. We are bombarded daily with news of distant crises, yet powerless to intervene. At the same time, we cling to the certainty of Amazon’s two-day delivery, UberEats’ thirty-minute arrival, Instagram’s fifteen-second comforts. Those of us who benefit from modernity have made our immediate environments comfortable at the expense of the wider world. With less to meaningfully strive for, we chase dopamine instead. We are harvested from and fed cheap comforts at once.
+Our modern notion of infrastructure rests on the promise of stability. But the world itself is becoming less predictable, even as our immediate lives grow more predictable. We are bombarded daily with news of distant crises, yet powerless to intervene. At the same time, we cling to the certainty of Amazon’s two-day delivery, Uber Eats’ thirty-minute arrival, Instagram’s fifteen-second comforts. Those of us who benefit from modernity have made our immediate environments comfortable at the expense of the wider world. With less to meaningfully strive for, we chase dopamine instead. We are harvested from and fed cheap comforts at once.
 
 This instant gratification takes the “harvest” out of sustaining ourselves. Unlike beavers, who first and foremost build enduring habitats, modern society rushes to reap before seeds are even sown.
 
